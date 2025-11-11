@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MENACE Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">MENACE Viewer</h1>
+        <p class="madeby">made by <a href="https://github.com/PedroBazzarella">Pedro Bazzarella</a></p>
+    </header>
+    <main>
+        <div class="main-card">
+            <div class="interface">
+                <table id="board">
+                    <tr>
+                        <td data-index="0"></td>
+                        <td data-index="1"></td>
+                        <td data-index="2"></td>
+                    </tr>
+                    <tr>
+                        <td data-index="3"></td>
+                        <td data-index="4"></td>
+                        <td data-index="5"></td>
+                    </tr>
+                    <tr>
+                        <td data-index="6"></td>
+                        <td data-index="7"></td>
+                        <td data-index="8"></td>
+                    </tr>
+                </table>
+            </div>
+            <div class="results">
+                <p>Click the board to set X, O, or blank. The application will return the index of the MENACE box.</p>
+                <p id="box-index">Box Index: <span id="index-span">34</span></p>
+            </div>
+        </div>
+    </main>
+    <footer>
+
+    </footer>
+    <script src="states.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

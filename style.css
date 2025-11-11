@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+header {
+    background-color: #d0d0d0;
+    border-radius: 0 0 10px 10px;
+    padding: 1em 3em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #aaa;
+}
+
+h1, p {
+    margin: 0;
+    display: inline-block;
+}
+
+header h1.logo {
+    font-size: 2em;
+}
+
+header p.madeby {
+    font-size: 0.9em;
+    color: #555;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.main-card {
+    background-color: #f5f5f5;
+    border: 2px solid #ccc;
+    border-radius: 15px;
+    padding: 2em;
+    margin: 2em;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    text-align: center;
+    display: flex;
+}
+
+div.interface {
+    width: 60%;
+    border-right: 2px solid #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#board {
+    width: 30rem;
+    border-collapse: collapse;
+    user-select: none;
+}
+
+#board tr {
+    height: 10rem;
+    width: 30rem;
+    border-bottom: 2px solid #555;
+}
+
+#board tr:nth-child(3) {
+    border-bottom: none;
+}
+
+#board td {
+    width: 10rem;
+    height: 10rem;
+    border-right: 2px solid #555;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 4em;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+#board tr td:nth-child(3) {
+    border-right: none;
+}
+
+#board td:hover {
+    background-color: #e0e0e0;
+}
+
+div.results {
+    width: 40%;
+    padding: 2em;
+}
+
+#box-index {
+    font-size: 1.5em;
+    margin-top: 2em;
+}
+
+#box-index span {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 1em 2em;
+    }
+
+    header p.madeby {
+        text-align: end;
+    }
+
+    div.main-card {
+        flex-direction: column;
+        padding: 1em;
+    }
+
+    div.interface, div.results {
+        width: 100%;
+        border: none;
+        padding: 1em 0;
+    }
+
+    #board {
+        width: 100%;
+    }
+
+    #board tr {
+        height: 8rem;
+    }
+
+    #board td {
+        width: 8rem;
+        height: 8rem;
+        font-size: 3em;
+    }
+}

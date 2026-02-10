@@ -295,6 +295,18 @@ const game_states = {
         "oboobxxbx",
         "oboxbxobx",
         "obxbboxox",
-        "obxbboxxo"
+        "obxbboxxo",
+        "obxbooxbx",
+        "obxobbxox",
+        "obxobbxxo",
+        "obxoboxbx",
+        "obxxbboxo",
+        "obxxboobx",
+        "obxxobobx",
+        "ooxbbbxxo",
+        "ooxbobxbx",
+        "ooxobbxbx",
+        "ooxxbbobx",
+        "obxxbboxo"
     ]
 }

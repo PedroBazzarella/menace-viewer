@@ -20,7 +20,7 @@ function mirrorBoard(boardString) {
 }
 
 function findState(boardString, states) {
-    let playNumber = boardString.split("b").length - 1; // Fixed typo: 'lenght' -> 'length'
+    let playNumber = boardString.split("b").length - 1;
     if (playNumber == 7) {
         for (let i = 0; i < states[3].length; i++) {
             let state = states[3][i];

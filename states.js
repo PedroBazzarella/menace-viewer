@@ -121,7 +121,7 @@ const game_states = {
         "bxobbbxbo",
         "bxxbbbobo",
         "obobbbxbx",
-        "obxbbbbxo"
+        "obxbbbxbo"
     ],
     7: [
         "bbbooxxxo",
